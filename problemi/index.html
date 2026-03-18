@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<!-- Manca l'attributo. Sul tag HTML. I lettori schermo non sa ne in che lingua leggere il contenuto.-->
+<html>
+<head>
+  <!-- Il titolo è assente. I lettori schermo EI motori di ricerca non sanno di cosa parla la pagina.  -->
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Manca un link "salta al contenuto principale". Gli utenti da tastiera devono scorrere ogni volta tutta la navigazione prima di arrivare al contenuto. -->
+
+  <!-- Div al posto di header. Non c'è struttura semantica, i lettori schermo non riconoscono questa sezione come intestazione della pagina. -->
+  <div>
+  
+    <!-- usato div al posto di h1. -->
+    <div style="font-size: 24px; font-weight: bold;">Come fare la pizza margherita</div>
+
+    <!-- La navigazione deve essere un <nav>.  -->
+    <div>
+      <a href="#">Clicca qui</a> |
+      <a href="#">Leggi di più</a> |
+      <a href="#">Vai</a>
+    </div>
+  </div>
+
+  <!-- qui ci va il tag <main> -->
+  <div>
+
+    <!--  Mancano separazioni tematiche (section) -->
+
+    <!-- i titoli non seguono una gerarchia logica. Si salta da nessun <h1> a <h3>.
+         I lettori schermo usano i titoli per navigare: una gerarchia rotta disorientata l'utente. -->
+    <h3>Pizza Margherita</h3>
+
+    <!-- immagine senza attributo alt. I lettori schermo non possono descriverla.
+         se è informativa serve una descrizione. -->
+    <img src="https://picsum.photos/600/200" width="600" height="200" />
+
+    <!-- usato <b> per dare "importanza" visiva, ma per importanza semantica si usa <strong>.
+         <b> è solo visivo e non comunica enfasi ai lettori schermo. -->
+    <p>
+      La pizza Margherita è uno dei simboli della cucina italiana nel mondo. Nata a Napoli
+      alla fine dell'Ottocento, deve il suo nome alla regina Margherita di Savoia. I suoi colori
+      — rosso, bianco e verde — richiamano il tricolore italiano.
+    </p>
+
+    <p>
+      Il segreto di una buona Margherita sta nella qualità degli ingredienti:
+      <b>farina 00, pomodoro San Marzano e mozzarella di bufala</b> sono ingredienti fondamentali
+      che non si possono sostituire se si vuole un risultato autentico.
+    </p>
+
+    <!-- link che apre in nuova scheda senza avvisare l'utente.
+         L'apertura inaspettata di una nuova scheda disorientata, specialmente gli utenti di lettori schermo. -->
+    <p>
+      Per approfondire la storia della pizza napoletana,
+      <a href="https://example.com" target="_blank">leggi l'articolo completo</a>.
+    </p>
+
+    <h3>Ingredienti (per 2 pizze)</h3>
+
+    <!-- tabella dati senza <th>, thead, tbody e senza attributo scope.
+         I lettori schermo non possono associare i dati alle intestazioni di colonna/riga. -->
+    <table>
+      <tr>
+        <td>Ingrediente</td>
+        <td>Quantità</td>
+        <td>Note</td>
+      </tr>
+      <tr>
+        <td>Farina 00</td>
+        <td>500 g</td>
+        <td>Oppure farina Manitoba</td>
+      </tr>
+      <tr>
+        <td>Mozzarella di bufala</td>
+        <td>250 g</td>
+        <td>Sgocciolata bene</td>
+      </tr>
+      <tr>
+        <td>Pomodori San Marzano</td>
+        <td>400 g</td>
+        <td>Pelati e schiacciati a mano</td>
+      </tr>
+      <tr>
+        <td>Lievito di birra fresco</td>
+        <td>7 g</td>
+        <td>Oppure 3 g di lievito secco</td>
+      </tr>
+      <tr>
+        <td>Olio extravergine d'oliva</td>
+        <td>2 cucchiai</td>
+        <td>Per condire a crudo</td>
+      </tr>
+      <tr>
+        <td>Sale</td>
+        <td>10 g</td>
+        <td></td>
+      </tr>
+    </table>
+
+    <h3>Preparazione</h3>
+
+    <!-- usato <div> con numeri manuali invece di <ol> (lista ordinata).
+         I lettori schermo non annunciano il numero del passo né il totale dei passi. -->
+    <div>
+      <div>1. Sciogliete il lievito in 300 ml di acqua tiepida con un pizzico di zucchero. Lasciate riposare 10 minuti finché non forma una leggera schiuma.</div>
+      <div>2. In una ciotola grande, versate la farina a fontana. Aggiungete al centro l'acqua con il lievito e il sale. Impastate energicamente per almeno 10 minuti fino a ottenere un impasto liscio ed elastico.</div>
+      <div>3. Coprite con un canovaccio umido e lasciate lievitare in un luogo caldo per 2 ore, o finché il volume non raddoppia.</div>
+      <div>4. Dividete l'impasto in 2 panetti. Stendeteli su una superficie infarinata fino a ottenere dischi di circa 30 cm di diametro. [...]</div>
+    </div>
+
+    <h3>Lascia un commento sulla ricetta</h3>
+    
+         <!--I lettori schermo non sanno cosa chiedono i campi. Il placeholder non sostituisce la label:
+         scompare mentre si digita e non è sempre letto correttamente. -->
+    <form>
+
+     <!-- nessuna label, solo placeholder come "descrizione" del campo. -->
+      <input type="text" placeholder="Il tuo nome" class="errore" /><br /><br />
+
+    <!-- campo email senza label e senza messaggio di errore accessibile.
+           L'indicazione di errore è solo il bordo rosso (problema colore, vedi CSS sopra). -->
+      <input type="email" placeholder="La tua email" class="errore" /><br /><br />
+
+      <!-- <textarea> senza label associata. -->
+      <textarea placeholder="Scrivi il tuo commento..." rows="4" cols="40"></textarea>
+      <br /><br />
+        
+      <!-- gruppo di checkbox senza <fieldset> e <legend>.
+           Gli utenti di lettori schermo non capiscono a quale domanda appartengono le opzioni -->
+      <div>
+        <input type="checkbox" id="c1" /> <label for="c1">Ho provato questa ricetta</label><br />
+        <input type="checkbox" id="c2" /> <label for="c2">Iscriviti alla newsletter di cucina</label>
+      </div>
+      <br />
+
+      <!-- il bottone non ha un testo descrittivo chiaro.
+           "OK" non comunica l'azione che verrà eseguita (invio del commento). -->
+      <button class="btn" type="submit">OK</button>
+
+      <!-- elemento cliccabile creato con <div> invece di <button>.
+           Non è raggiungibile da tastiera (niente Tab), non ha ruolo semantico,
+           non viene annunciato come pulsante dai lettori schermo. -->
+      <div class="btn" onclick="alert('Commento annullato')">Annulla</div>
+
+    </form>
+
+  </div>
+  <!-- div al posto di footer -->
+  <div style="margin-top: 40px; color: #bbbbbb;">
+    &copy; 2026 Cucina Italiana. Tutti i diritti riservati.
+  </div>
+
+</body>
+</html>

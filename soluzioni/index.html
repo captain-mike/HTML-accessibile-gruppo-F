@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <title>Ricetta della pizza margherita - Cucina Italiana</title>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <a href="#contenuto-principale" class="skip-link">Salta al contenuto principale</a>
+
+  <header>
+    <h1>Come fare la pizza margherita</h1>
+
+    <nav aria-label="principale">
+      <ul>
+        <li>
+          <a href="#">Home</a>
+        </li>
+        <li>
+          <a href="#">Ricette</a>
+        </li>
+        <li>
+          <a href="#">Chi Siamo</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenuto-principale">
+
+    <section aria-labelledby="titolo-storia">
+      <h2 id="titolo-storia">Cenni storici</h2>
+
+      <img src="https://picsum.photos/600/200" width="600" height="200"
+        alt="Una pizza margherita appena sfornata con pomodoro, mozzarella e basilico fresco" />
+
+      <p>
+        La pizza Margherita è uno dei simboli della cucina italiana nel mondo. Nata a Napoli
+        alla fine dell'Ottocento, deve il suo nome alla regina Margherita di Savoia. I suoi colori
+        — rosso, bianco e verde — richiamano il tricolore italiano.
+      </p>
+
+      <p>
+        Il segreto di una buona Margherita sta nella qualità degli ingredienti:
+        <strong>farina 00, pomodoro San Marzano e mozzarella di bufala</strong> sono ingredienti fondamentali
+        che non si possono sostituire se si vuole un risultato autentico.
+      </p>
+
+      <!-- link che apre in nuova scheda senza avvisare l'utente.
+            L'apertura inaspettata di una nuova scheda disorientata, specialmente gli utenti di lettori schermo. -->
+      <p>
+        Per approfondire la storia della pizza napoletana,
+        <a href="https://example.com" target="_blank">leggi l'articolo completo <span>(si apre in una nuova
+            scheda)</span></a>.
+      </p>
+    </section>
+
+    <section aria-labelledby="titolo-ingredienti">
+      <h2 id="titolo-ingredienti">Ingredienti (per 2 pizze)</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Ingrediente</th>
+            <th scope="col">Quantità</th>
+            <th scope="col">Note</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Farina 00</td>
+            <td>500 g</td>
+            <td>Oppure farina Manitoba</td>
+          </tr>
+          <tr>
+            <td>Mozzarella di bufala</td>
+            <td>250 g</td>
+            <td>Sgocciolata bene</td>
+          </tr>
+          <tr>
+            <td>Pomodori San Marzano</td>
+            <td>400 g</td>
+            <td>Pelati e schiacciati a mano</td>
+          </tr>
+          <tr>
+            <td>Lievito di birra fresco</td>
+            <td>7 g</td>
+            <td>Oppure 3 g di lievito secco</td>
+          </tr>
+          <tr>
+            <td>Olio extravergine d'oliva</td>
+            <td>2 cucchiai</td>
+            <td>Per condire a crudo</td>
+          </tr>
+          <tr>
+            <td>Sale</td>
+            <td>10 g</td>
+            <td></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section aria-labelledby="titolo-preparazione">
+      <h3 id="titolo-preparazione">Preparazione</h3>
+
+      <ol>
+        <li>Sciogliete il lievito in 300 ml di acqua tiepida con un pizzico di zucchero. Lasciate riposare 10 minuti
+          finché non forma una leggera schiuma.</li>
+        <li>In una ciotola grande, versate la farina a fontana. Aggiungete al centro l'acqua con il lievito e il
+          sale. Impastate energicamente per almeno 10 minuti fino a ottenere un impasto liscio ed elastico.</li>
+        <li>Coprite con un canovaccio umido e lasciate lievitare in un luogo caldo per 2 ore, o finché il volume non
+          raddoppia.</li>
+        <li>Dividete l'impasto in 2 panetti. Stendeteli su una superficie infarinata fino a ottenere dischi di circa
+          30 cm di diametro. [...]</li>
+      </ol>
+
+    </section>
+  </main>
+
+  <aside>
+
+    <h3>Lascia un commento sulla ricetta</h3>
+
+
+    <form>
+
+      <div>
+        <label for="nome">Il tuo nome</label>
+        <input type="text" id="nome" name="nome" placeholder="Il tuo nome" class="errore" aria-invalid="true" aria-describedby="nome-errore" />
+        <span id="nome-errore" class="messaggio-errore">Il nome è obbligatorio.</span>
+      </div>
+
+      <div>
+        <label for="email">La tua email</label>
+        <input type="email" id="email" name="email" placeholder="La tua email" class="errore" />
+        <span id="email-errore" class="messaggio-errore">Inserisci un indirizzo email valido</span>
+      </div>
+
+      <div>
+        <label for="commento">Commento</label>
+        <textarea id="commento" name="commento" placeholder="Scrivi il tuo commento..." rows="4" cols="40"></textarea>
+      </div>
+
+      <!-- gruppo di checkbox senza <fieldset> e <legend>.
+            Gli utenti di lettori schermo non capiscono a quale domanda appartengono le opzioni -->
+      <fieldset>
+        <legend>Preferenze</legend>
+        <input type="checkbox" id="c1" /> <label for="c1">Ho provato questa ricetta</label>
+        <input type="checkbox" id="c2" /> <label for="c2">Iscriviti alla newsletter di cucina</label>
+      </fieldset>
+      <br />
+
+      <button class="btn" type="submit">Invia Commento</button>
+
+
+      <button class="btn-secondary" type="button" onclick="alert('Commento annullato')">Annulla</button>
+
+    </form>
+  </aside>
+
+  <footer>
+    &copy; 2026 Cucina Italiana. Tutti i diritti riservati.
+  </footer>
+
+</body>
+
+</html>

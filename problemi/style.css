@@ -1,0 +1,44 @@
+body {
+  /* font-size in pixel fissi. Blocca il ridimensionamento del testo impostato dall'utente nel browser. */
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+/* contrasto colore insufficiente. Testo grigio chiaro su sfondo bianco non supera il rapporto 4.5:1 richiesto da WCAG AA. */
+p {
+  color: #aaaaaa;
+}
+
+a {
+  /* rimosso il focus visibile sui link. Gli utenti da tastiera non vedono dove si trova il focus. */
+  outline: none;
+}
+
+/* il cursore del mouse cambia ma non ci sono altri indicatori visivi sullo stato dei bottoni. */
+.btn {
+  background-color: #e0e0e0;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+}
+
+.errore {
+  /* l'informazione "campo errato" viene comunicata SOLO tramite colore rosso,
+     senza testo o icona aggiuntiva. Gli utenti daltonici non possono distinguerla. */
+  border: 2px solid red;
+}
+
+.ok {
+  border: 2px solid green;
+}
+
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+td {
+  border: 1px solid #ccc;
+  padding: 8px;
+}
